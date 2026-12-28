@@ -1,16 +1,16 @@
-## Hi there 👋
+# Mega-Sena Conferidor — projeto Android
 
-<!--
-**TOMLAGOA/TOMLAGOA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aplicativo Android nativo em Kotlin + Jetpack Compose.
 
-Here are some ideas to get you started:
+- 100 canhotos; cada um aceita de 6 a 10 dezenas.
+- Seletor visual dos números de 01 a 60.
+- Cadastro dos seis números sorteados.
+- Conferência automática de todos os jogos preenchidos.
+- Relatório por canhoto com total de acertos e dezenas coincidentes.
+- Cálculo das combinações de quadra, quina e sena para jogos de 6 a 10 dezenas.
+- Salvamento automático local no celular, sem exigir internet ou conta.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Gerar o APK
+Este pacote contém o projeto-fonte, ainda não um APK compilado. Abra a pasta no Android Studio recente, aguarde a sincronização e instale o Android SDK Platform 35 se solicitado. Depois use **Build > Build Bundle(s) / APK(s) > Build APK(s)**. O APK de depuração será criado em `app/build/outputs/apk/debug/app-debug.apk`.
+
+Requisitos: Android Studio, JDK 17 e Android SDK Platform 35.
